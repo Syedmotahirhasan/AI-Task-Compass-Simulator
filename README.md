@@ -1,1 +1,0 @@
-# AI-Task-Compass-Simulator
